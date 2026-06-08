@@ -1,0 +1,7 @@
+{
+  "name": "latihan/phpmailer-registration-confirmation",
+  "description": "Latihan proyek konfirmasi pendaftaran email dengan PHPMailer dan Gmail SMTP",
+  "require": {
+    "phpmailer/phpmailer": "^6.8"
+  }
+}
